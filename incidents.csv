@@ -1,0 +1,5 @@
+id,status,restore_minutes,sla_minutes
+INC-001,resolved,35,60
+INC-002,resolved,75,60
+INC-003,resolved,20,60
+INC-004,open,,60
